@@ -38,3 +38,4 @@ It includes implementations of classical and Dynamic Petford–Welsh algorithms,
 - **`for_convergence_figs.ipynb`** – To get Figures of convergence of the algorithm  
 
 
+[![DOI](https://zenodo.org/badge/1040742792.svg)](https://doi.org/10.5281/zenodo.16924765)
